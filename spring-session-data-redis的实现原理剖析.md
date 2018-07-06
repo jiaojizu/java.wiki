@@ -30,9 +30,13 @@ spring-session-data-redis我们这里简称springSession。
 
 **6. 下面通过图我们看看SpringSession的实现原理**
 ***
+①sping配置类
 ![](https://github.com/jiaojizu/java/raw/master/%E5%8D%9A%E5%AE%A2%E5%9B%BE%E7%89%87%E8%B5%84%E6%BA%90/1.png)
+②request包装类
 ![](https://github.com/jiaojizu/java/raw/master/%E5%8D%9A%E5%AE%A2%E5%9B%BE%E7%89%87%E8%B5%84%E6%BA%90/2.png)
+③reponse包装类
 ![](https://github.com/jiaojizu/java/raw/master/%E5%8D%9A%E5%AE%A2%E5%9B%BE%E7%89%87%E8%B5%84%E6%BA%90/3.png)
+④替换request和reponse包装的调用流程
 ![](https://github.com/jiaojizu/java/raw/master/%E5%8D%9A%E5%AE%A2%E5%9B%BE%E7%89%87%E8%B5%84%E6%BA%90/4.png)
 至此已分享结束。
 
