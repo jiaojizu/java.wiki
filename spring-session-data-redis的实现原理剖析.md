@@ -25,6 +25,7 @@ spring-session-data-redis我们这里简称springSession。
 ***
 
 总体思路是通过一个过滤器，然后重新包装request和reponse以及session。
+在SpringSession实现过程中DelegatingFilterProxy就是这个过滤器入口。
 ***
 
 **6. 下面通过图我们看看SpringSession的实现原理**
