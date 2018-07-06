@@ -1,5 +1,4 @@
 
-# spring-session-data-redis的实现原理剖析
 **1.  写在前边**
 ***
 spring-session-data-redis我们这里简称springSession。
